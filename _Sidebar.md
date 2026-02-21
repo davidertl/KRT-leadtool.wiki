@@ -2,7 +2,7 @@
 
 ## New User Path
 
-- [Home (Index)](Home)
+- [KRT‐Leadtool Wiki (Index)](KRT‐Leadtool-Wiki)
 - [Overview and Architecture (System Intro)](Overview-and-Architecture)
 - [Setup and Installation (First-Time Setup)](Setup-and-Installation)
 - [Feature Guide (What You Can Do)](Feature-Guide)

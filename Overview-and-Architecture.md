@@ -42,4 +42,4 @@ Current behavior:
 
 ---
 
-← Previous: [Home](Home) | Next: [Setup and Installation](Setup-and-Installation) →
+← Previous: [KRT‐Leadtool Wiki](KRT‐Leadtool-Wiki) | Next: [Setup and Installation](Setup-and-Installation) →

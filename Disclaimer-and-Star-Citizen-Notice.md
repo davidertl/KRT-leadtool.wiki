@@ -28,4 +28,4 @@ This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imper
 
 ---
 
-← Previous: [Glossary and Limitations](Glossary-and-Limitations) | Next: [Home](Home) →
+← Previous: [Glossary and Limitations](Glossary-and-Limitations) | Next: [KRT‐Leadtool Wiki](KRT‐Leadtool-Wiki) →
