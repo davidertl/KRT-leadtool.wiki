@@ -1,5 +1,3 @@
-# KRT-Leadtool Wiki
-
 Welcome to the project wiki. This page is the central index.
 
 ## New User Path
