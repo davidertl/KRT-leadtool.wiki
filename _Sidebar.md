@@ -1,18 +1,37 @@
 # Navigation
 
-- [Home](Home)
-- [Overview and Architecture](Overview-and-Architecture)
-- [Setup and Installation](Setup-and-Installation)
-- [Feature Guide](Feature-Guide)
-- [Operational Workflows](Operational-Workflows)
-- [API, Admin, and Troubleshooting](API-Admin-and-Troubleshooting)
-- [Developer Flows and API](Developer-Flows-and-API)
-- [API Endpoint Matrix](API-Endpoint-Matrix)
-- [WebSocket Event Contracts](WebSocket-Event-Contracts)
-- [Data Model Reference](Data-Model-Reference)
-- [Permission Matrix](Permission-Matrix)
-- [Deployment Profiles and Environment](Deployment-Profiles-and-Environment)
-- [Security Hardening Status](Security-Hardening-Status)
-- [Roadmap and Future Specs](Roadmap-and-Future-Specs)
-- [Glossary and Limitations](Glossary-and-Limitations)
-- [Disclaimer and Star Citizen Notice](Disclaimer-and-Star-Citizen-Notice)
+## New User Path
+
+- [Home (Index)](Home)
+- [Overview and Architecture (System Intro)](Overview-and-Architecture)
+- [Setup and Installation (First-Time Setup)](Setup-and-Installation)
+- [Feature Guide (What You Can Do)](Feature-Guide)
+- [Operational Workflows (Live Operation Steps)](Operational-Workflows)
+
+## Mission Operations
+
+- [Operational Workflows (Runbook)](Operational-Workflows)
+- [Feature Guide (Operator Reference)](Feature-Guide)
+- [API, Admin, and Troubleshooting (Incidents and Fixes)](API-Admin-and-Troubleshooting)
+- [Permission Matrix (Role Access)](Permission-Matrix)
+
+## Developer Path
+
+- [Developer Flows and API (Development Flow)](Developer-Flows-and-API)
+- [API Endpoint Matrix (REST Contract)](API-Endpoint-Matrix)
+- [WebSocket Event Contracts (Realtime Contract)](WebSocket-Event-Contracts)
+- [Data Model Reference (Schema Reference)](Data-Model-Reference)
+- [Deployment Profiles and Environment (Environments)](Deployment-Profiles-and-Environment)
+
+## Admin and Security
+
+- [API, Admin, and Troubleshooting (Admin Tools)](API-Admin-and-Troubleshooting)
+- [Permission Matrix (Access Control)](Permission-Matrix)
+- [Security Hardening Status (Current Status)](Security-Hardening-Status)
+- [Deployment Profiles and Environment (Profile Rules)](Deployment-Profiles-and-Environment)
+
+## Project Context
+
+- [Roadmap and Future Specs (Planned Work)](Roadmap-and-Future-Specs)
+- [Glossary and Limitations (Terms and Limits)](Glossary-and-Limitations)
+- [Disclaimer and Star Citizen Notice (Legal Context)](Disclaimer-and-Star-Citizen-Notice)
